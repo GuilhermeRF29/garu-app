@@ -2,7 +2,7 @@
 
 O **Garu** pronto para usar: um app gratuito para brasileiros aprenderem inglês, do A1 ao C1.
 
-- **Instalar:** baixe o arquivo do Android ou do Windows em [Releases](https://github.com/GuilhermeRF29/garu-app/releases/latest).
+- **Instalar:** os arquivos do Android e do Windows vão aparecer em [Releases](https://github.com/GuilhermeRF29/garu-app/releases).
 - **Atualizar:** não precisa fazer nada. O app busca aqui, sozinho, as telas e lições novas e usa na próxima vez que você abrir.
 
 A pasta `a/` guarda os arquivos do app, cada um com o nome do próprio conteúdo (SHA-256), e `arquivos.json` diz qual é qual.
