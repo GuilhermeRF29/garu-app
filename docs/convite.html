@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Convite para o Garu</title>
+<meta name="description" content="Alguém quer aprender inglês junto com você no Garu.">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="icone.png">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main class="convite">
+<img src="garu.webp" alt="Garu, um gato rajado, dando oi">
+<h1>Alguém quer estudar com você</h1>
+<div id="tem" hidden>
+<p>Este é um convite de amizade no Garu, o app gratuito de inglês para brasileiros.</p>
+<p class="codigo" id="codigo"></p>
+<p><a class="botao" id="abrir">Abrir no Garu</a></p>
+<p class="suave">Não abriu? No app, vá em Você, Amigos e digite o código.</p>
+</div>
+<p id="falta">Este link está incompleto. Peça outro para quem convidou.</p>
+<h2>Ainda não tem o Garu?</h2>
+<p>Ele está em fase de testes. Quem convidou você pode mandar o arquivo de instalação. <a href="./">Conhecer o Garu</a></p>
+</main>
+<script>
+// O código vem depois do # e por isso não chega a servidor nenhum.
+const c = location.hash.slice(1);
+if (/^[2-9A-HJ-NP-Z]{8}$/.test(c)) {
+  document.getElementById('codigo').textContent = c.slice(0, 4) + '-' + c.slice(4);
+  document.getElementById('abrir').href = 'garu://amigo?c=' + c;
+  document.getElementById('tem').hidden = false; document.getElementById('falta').hidden = true;
+}
+</script>
+</body>
+</html>

@@ -18,3 +18,6 @@ a { color: var(--link); }
 .suave, footer { color: var(--suave); }
 footer { border-top: 1px solid var(--linha); }
 @media (max-width: 560px) { .abre { flex-direction: column; text-align: center; } .abre img { width: 170px; } h1 { font-size: 2.125rem; } }
+.convite { text-align: center; } .convite img { width: 190px; height: auto; }
+.codigo { font: 800 2.25rem/1.2 Titulo, system-ui, sans-serif; letter-spacing: .06em; }
+.botao { display: inline-block; padding: 14px 28px; border-radius: 16px; background: #ffb52e; color: #4a2a08; font: 800 1.125rem Titulo, system-ui, sans-serif; text-decoration: none; box-shadow: 0 4px 0 #d98a0b; }
