@@ -1,0 +1,25 @@
+name: Voltar versão
+# O botão de emergência: põe de novo no ar uma versão guardada. Só quem pode escrever neste repositório consegue apertar.
+on:
+  workflow_dispatch:
+    inputs:
+      versao:
+        description: 'Escreva "anterior", o número de uma versão, ou deixe vazio para só ver a lista'
+        required: false
+permissions:
+  contents: write
+concurrency: voltar
+jobs:
+  voltar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env: { VERSAO: '${{ inputs.versao }}' }
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with: { ref: main, fetch-depth: 0 }
+      - shell: bash # com este nome, um erro do script para tudo
+        run: |
+          node .github/voltar.mjs $(printf '%s' "$VERSAO" | tr -cd 'a-z0-9') | tee -a "$GITHUB_STEP_SUMMARY"
+          git diff --cached --quiet && exit 0
+          git -c user.name=Garu -c user.email=garu@users.noreply.github.com commit -qm "Volta para a versão $VERSAO"
+          git push origin HEAD:main
