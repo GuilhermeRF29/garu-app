@@ -20,6 +20,7 @@ jobs:
       - shell: bash # com este nome, um erro do script para tudo
         run: |
           node .github/voltar.mjs $(printf '%s' "$VERSAO" | tr -cd 'a-z0-9') | tee -a "$GITHUB_STEP_SUMMARY"
+          git push --dry-run origin HEAD:main # prova que o botão consegue publicar, mesmo quando só mostra a lista
           git diff --cached --quiet && exit 0
           git -c user.name=Garu -c user.email=garu@users.noreply.github.com commit -qm "Volta para a versão $VERSAO"
           git push origin HEAD:main
