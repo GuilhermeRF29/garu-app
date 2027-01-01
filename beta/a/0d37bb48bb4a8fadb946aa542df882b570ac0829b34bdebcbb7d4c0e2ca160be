@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; script-src &#39;self&#39; &#39;wasm-unsafe-eval&#39;; style-src &#39;self&#39; &#39;unsafe-inline&#39;; img-src &#39;self&#39; data: blob:; font-src &#39;self&#39; data:; media-src &#39;self&#39; data: blob:; worker-src &#39;self&#39; blob:; object-src &#39;none&#39;; base-uri &#39;none&#39;; form-action &#39;none&#39;; connect-src &#39;self&#39; data: blob: https://xvtoinpbjcjlfibxmnmx.supabase.co https://raw.githubusercontent.com https://api.languagetool.org https://generativelanguage.googleapis.com https://api.groq.com https://openrouter.ai">
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>Garu</title>
+<meta name="description" content="Inglês do A1 ao C1 com o Garu, um gato que também é coruja.">
+<meta name="theme-color" content="#f6f5fb">
+<link rel="icon" href="./icones/192.png">
+<link rel="apple-touch-icon" href="./icones/192.png">
+  <script type="module" crossorigin src="./assets/index-DokEnk7m.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BETWvvWk.css">
+<link rel="manifest" href="./manifest.webmanifest"></head>
+<body>
+<!-- O nome na abertura, igual ao do Android (drawable/nome.xml). Fica aqui para aparecer antes do app carregar; quem o tira é o App.svelte. Desenho em arte/icones/nome.svg. -->
+<div id="abertura"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 70 948 384" fill="#4a2a16" stroke="#4a2a16" stroke-width="12" stroke-linejoin="round"><g><path fill-rule="evenodd" d="M128 136A94 94 0 1 0 128 324A94 94 0 1 0 128 136ZM128 182A48 48 0 1 1 128 278A48 48 0 1 1 128 182Z"/><path d="M174 160Q208 148 228 122V326C228 408 158 440 86 430C60 426 40 416 28 400C24 393 30 388 38 391C98 414 174 396 174 322Z"/></g><g><path fill-rule="evenodd" d="M364 136A94 94 0 1 0 364 324A94 94 0 1 0 364 136ZM364 182A48 48 0 1 1 364 278A48 48 0 1 1 364 182Z"/><path d="M410 160Q444 148 464 122V324H438Q420 316 410 288Z"/></g><g><path d="M508 122Q528 148 562 160V320H508Z"/><path d="M556 236C558 174 598 134 656 138L646 190C602 186 562 204 562 262Z"/></g><g><path d="M696 92C730 108 752 134 762 168Q752 178 752 204V226C750 260 774 278 806 278S862 260 860 226V204Q860 178 850 168C860 134 882 108 916 92C921 134 914 160 914 190V222C914 284 870 324 806 324S698 284 698 222V190C698 160 691 134 696 92Z"/></g></svg></div>
+<div id="app"></div></body>
+</html>
