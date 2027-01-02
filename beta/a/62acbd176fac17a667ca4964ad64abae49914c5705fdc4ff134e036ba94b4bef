@@ -10,8 +10,8 @@
 <meta name="theme-color" content="#f6f5fb">
 <link rel="icon" href="./icones/192.png">
 <link rel="apple-touch-icon" href="./icones/192.png">
-  <script type="module" crossorigin src="./assets/index-C1oZnuxQ.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BYhSKKK9.css">
+  <script type="module" crossorigin src="./assets/index-CTGyaRgb.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DiCdJjqs.css">
 <link rel="manifest" href="./manifest.webmanifest"></head>
 <body>
 <!-- O nome na abertura, igual ao do Android (drawable/nome.xml). Fica aqui para aparecer antes do app carregar; quem o tira é o App.svelte. Desenho em arte/icones/nome.svg. -->
